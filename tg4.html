@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moell Baby Care | Landscape Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --moell-yellow: #FFDE59;
+            --moell-green: #6BCB77;
+            --moell-cream: #FFF9F0;
+            --text-dark: #5a4b14;
+        }
+
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: 'Nunito', sans-serif; background: var(--moell-cream); color: var(--text-dark); }
+
+        /* --- HERO LANDSCAPE --- */
+        .hero-landscape {
+            display: flex;
+            align-items: center;
+            min-height: 700px;
+            background: 
+                linear-gradient(90deg, 
+                    rgba(255, 222, 89, 0.95) 35%, 
+                    rgba(255, 222, 89, 0.7) 50%, 
+                    transparent 100%), 
+                url('https://images.unsplash.com/photo-1544126592-807daa2b565b?q=80&w=2070&auto=format&fit=crop'); 
+            background-size: cover;
+            background-position: center right;
+            padding: 0 8%;
+            border-bottom: 10px solid var(--moell-yellow);
+        }
+
+        .hero-text { flex: 1; max-width: 550px; position: relative; z-index: 2; }
+        .hero-text h1 { font-family: 'Fredoka', sans-serif; font-size: 4.5rem; margin-bottom: 15px; color: var(--text-dark); line-height: 1; }
+        
+        .hero-product-img {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-product-img img {
+            width: 85%;
+            max-width: 480px;
+            filter: drop-shadow(0 25px 50px rgba(90, 75, 20, 0.3));
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .btn-order {
+            background: var(--text-dark);
+            color: white;
+            padding: 20px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(90, 75, 20, 0.2);
+        }
+
+        .btn-order:hover {
+            background: var(--moell-green);
+            transform: scale(1.05);
+        }
+
+        /* --- GALLERY SECTION --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            padding: 40px 8%;
+            background: white;
+        }
+        .gallery-item {
+            height: 250px;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            background: rgba(255, 222, 89, 0.8);
+            width: 100%;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* --- HOW TO USE --- */
+        .steps-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 80px 8%;
+        }
+        .step-landscape-card {
+            background: white;
+            padding: 30px;
+            border-radius: 30px;
+            flex: 1;
+            text-align: center;
+            border: 2px solid var(--moell-yellow);
+        }
+        .step-landscape-card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero-landscape">
+        <div class="hero-text">
+            <p style="font-weight: 800; letter-spacing: 3px; color: #7a6300; margin-bottom: 5px;">PILIHAN TERBAIK BUNDA</p>
+            <h1>Lembut &<br>Aman.</h1>
+            <p style="font-size: 1.3rem; margin-bottom: 30px; line-height: 1.5;">Perlindungan intensif untuk kulit sensitif bayi dengan kekuatan bahan alami organik.</p>
+            <!-- NOMOR WA TERUPDATE -->
+            <a href="https://wa.me/6285946577821" class="btn-order">PESAN SEKARANG</a>
+        </div>
+        <div class="hero-product-img">
+            <img src="img/Moell_Multipurpose_Balm_30gr-removebg-preview.png" alt="Moell Baby Product">
+        </div>
+    </section>
+
+    <!-- PRODUCT HIGHLIGHT GALLERY -->
+    <section class="gallery-grid">
+        <div class="gallery-item">
+            <img src="img/Multipurpose Balm Moell 30 gr Every Multipurpose Balm.jpg" alt="Moell Balm">
+            <div class="gallery-overlay">Moell Baby Balm</div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/[Kemasan Baru] MOELL Intensive Nourish Gentle Body Wash 185ml.jpg" alt="Moell Wash">
+            <div class="gallery-overlay">Body Wash</div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/Moell Body Lotion Moist Skin 185gr.jpg" alt="Moell Lotion">
+            <div class="gallery-overlay">Baby Lotion</div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/MOELL Hair Lotion Moell Lotion Moell Body Wash Moell Sunscreen Moell Face Cream Moell Shampoo.jpg" alt="Moell Oil">
+            <div class="gallery-overlay">Hair Oil</div>
+        </div>
+    </section>
+
+    <!-- HOW TO USE LANDSCAPE -->
+    <h2 style="text-align: center; font-family: 'Fredoka', sans-serif; font-size: 2.5rem; margin-top: 60px;">3 Langkah Mudah Penggunaan</h2>
+    <section class="steps-container">
+        <div class="step-landscape-card">
+            <img src="img/download (23).jpg" alt="Step 1">
+            <h3>1. Bersihkan</h3>
+            <p>Pastikan kulit bayi dalam keadaan bersih dan kering sebelum aplikasi.</p>
+        </div>
+        <div class="step-landscape-card">
+            <img src="img/Babypflege_ Welche Pflegeprodukte Eltern wirklich brauchen – und welche unnötig sind.jpg" alt="Step 2">
+            <h3>2. Oleskan</h3>
+            <p>Ambil secukupnya dan oleskan merata pada area yang membutuhkan.</p>
+        </div>
+        <div class="step-landscape-card">
+            <img src="img/Panduan Memijat Bayi yang Benar dan Manfaatnya untuk si Kecil.jpg" alt="Step 3">
+            <h3>3. Pijat</h3>
+            <p>Berikan pijatan lembut agar produk meresap sempurna ke kulit bayi.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="text-align: center; padding: 50px; background: var(--text-dark); color: white;">
+        <p>© 2026 Moell Official Store Indonesia - Teruji Dermatologis</p>
+    </footer>
+
+</body>
+</html>
